@@ -54,4 +54,5 @@ Follow the [TTG installation instructions](https://github.com/TESSEorg/ttg/blob/
 
 ## Slides
 
-Coming soon
+[ECP-Sept-22.pdf](assets/ECP-Sept-22.pdf)
+    
