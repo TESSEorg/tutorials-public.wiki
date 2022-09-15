@@ -24,7 +24,7 @@ The tutorial is available to everyone, and participants from any background are 
 
 ### Tutorial Sources
 
- - Download the tutorial sources from here: [TBD](tbd)
+ - Download the tutorial sources from here: [ECP-Sept-22.tgz](assets/ECP-Sept-22.tgz)
 
  - Create a directory in which you will host the tutorial code (we call this directory TUTORIALDIR from now on)
 
