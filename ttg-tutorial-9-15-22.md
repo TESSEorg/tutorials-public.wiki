@@ -22,18 +22,36 @@ The tutorial is available to everyone, and participants from any background are 
 
 ## Tutorial material
 
-Docker image: use [therault/ttg-tutorial-22-09-15:latest](https://hub.docker.com/repository/docker/therault/ttg-tutorial-22-09-15) from the [docker hub](https://hub.docker.com/):
+### Tutorial Sources
 
-  - `docker pull therault/ttg-tutorial-22-09-15:latest`
+ - Download the tutorial sources from here: [TBD](tbd)
+
+ - Create a directory in which you will host the tutorial code (we call this directory TUTORIALDIR from now on)
+
+ - extract the tutorial sources in TUTORIALDIR: `TUTORIALDIR> tar xzvf ttg-tutorial.tgz`
+
+### Docker Image
+
+If you need to, install docker following your [Operating System instructions](https://docs.docker.com/engine/install/)
+
+Note for Linux systems: if you install docker via a package manager, it may be needed to add your user to the `docker` group and logout/login again (or `su - $USER` to force the OS to process login in the new shell) to make this change visible.
+
+Use [therault/ttg-tutorial-22-09-15:latest](https://hub.docker.com/repository/docker/therault/ttg-tutorial-22-09-15) from the [docker hub](https://hub.docker.com/). From the TUTORIALDIR directory, run the following commands:
+
+  - `docker pull therault/ttg-tutorial-22-09-15:latest` to download the docker image (only needed once)
   
-  - create a directory to hold the tutorial tests, and move into it
-
   - `docker run --name ttg-tutorial -it --rm -v $PWD/:/home/tesse/tutorial therault/ttg-tutorial-22-09-15`
 
-This will open a shell inside the docker image. You can compile and run the tests from this shell. You cannot edit files in this shell, as no editor has been installed. However, the host directory from which you launched the `docker run` command is mounted in the docker image under the PATH `/home/tesse/tutorial`. You can thus create and edit files from your host, using your preferred IDE, and compile and run tests inside the container.
+This last command will open a shell inside the docker image. You can compile and run the tests from this shell. You cannot edit files in this shell, as no editor has been installed. However, the host directory from which you launched the `docker run` command is mounted in the docker image under the PATH `/home/tesse/tutorial`. You can thus create and edit files from your host, using your preferred IDE, and compile and run tests inside the container.
 
 We use VSCode and the Remote Containers add-on to streamline this integration: after launching the `docker run` command, launch VSCode, install the Remote Containers add-on, Open the tutorial folder on the host. Get the command prompt in VSCode and type 'Remote Containers: attach to running container'; select the ttg-tutorial container. You can now use VSCode as your IDE to create files, edit them, compile and run things directly in the container.
 
 The `--rm` flag in the `docker run` command will automatically delete the container at the end of the session. Files in the tutorial directory will be preserved, but others will be lost. Remove the `--rm` flag and manage the containers manually if you want to edit files outside the `tutorial/` directory inside the container.
 
-Slides: Coming soon
+### Alternatively, compile and install TTG.
+
+Follow the [TTG installation instructions](https://github.com/TESSEorg/ttg/blob/master/INSTALL.md)
+
+## Slides
+
+Coming soon
