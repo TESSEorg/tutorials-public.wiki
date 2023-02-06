@@ -28,7 +28,9 @@ The tutorial is available to everyone, and participants from any background are 
 
  - Create a directory in which you will host the tutorial code (we call this directory TUTORIALDIR from now on)
 
- - extract the tutorial sources in TUTORIALDIR: `TUTORIALDIR> tar xzvf ECP-Feb-23.tgz`
+ - Move the downloaded file from your browser `Download` directory into `TUTORIALDIR`
+
+ - extract the tutorial sources in TUTORIALDIR: `tar xzvf ECP-Feb-23.tgz`
 
 ### Docker Image
 
