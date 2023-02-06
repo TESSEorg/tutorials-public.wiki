@@ -24,7 +24,7 @@ The tutorial is available to everyone, and participants from any background are 
 
 ### Tutorial Sources
 
- - Download the tutorial sources from here: [ECP-Feb-08.tgz](assets/ECP-Feb-08.tgz)
+ - Download the tutorial sources from here: [ECP-Feb-23.tgz](assets/ECP-Feb-23.tgz)
 
  - Create a directory in which you will host the tutorial code (we call this directory TUTORIALDIR from now on)
 
@@ -54,4 +54,4 @@ Follow the [TTG installation instructions](https://github.com/TESSEorg/ttg/blob/
 
 ## Slides
 
-[ECP-Feb-08.pdf](assets/ECP-Feb-08.pdf)
+[ECP-Feb-23.pdf](assets/ECP-Feb-23.pdf)
